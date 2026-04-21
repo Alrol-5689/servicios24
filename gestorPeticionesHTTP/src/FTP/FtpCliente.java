@@ -67,10 +67,10 @@ public class FtpCliente {
     }
 
     public static void main(String[] args) {
-        String server = "ftp.dlptest.com";  // Cambia esto por la dirección de tu servidor FTP
+        String server = "ftp.dlptest.com";  // Cambias esto por la dirección de tu servidor FTP
         int port = 21;  // Puerto FTP por defecto
-        String username = "dlpuser";  // Cambia esto por tu nombre de usuario FTP
-        String password = "rNrKYTX9g7z3RgJRmxWuGHbeu";  // Cambia esto por tu contraseña FTP
+        String username = "dlpuser";  // Cambias esto por tu nombre de usuario FTP
+        String password = "rNrKYTX9g7z3RgJRmxWuGHbeu";  // Cambias esto por tu contraseña FTP
 
         // Archivos de ejemplo (ajusta las rutas según tus necesidades)
         String localFilePath = "C:/path/to/local/file.txt";  // Archivo local que se va a subir

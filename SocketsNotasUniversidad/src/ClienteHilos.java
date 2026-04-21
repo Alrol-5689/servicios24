@@ -33,7 +33,7 @@ class ClienteHilos {
                     continue;
                 }
                 salida.println(opcion);
-                salida.flush();
+                salida.flush(); //forzar el envío inmediato de los datos del buffer
                 salida.println(nombre);
                 salida.flush();
                 

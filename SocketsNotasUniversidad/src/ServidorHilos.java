@@ -74,11 +74,11 @@ class ServidorHilos extends Thread {
     private synchronized String modificarNota(String nombre, String nuevaNota) throws IOException {
     	verificarArchivo(); // Asegurar que el archivo existe
     	File archivo = new File(FICHERO);
-        List<String> lineas = new ArrayList<>(Files.readAllLines(archivo.toPath()));
+        List<String> lineas = new ArrayList<>(Files.readAllLines(archivo.toPath()));//lee todas las líneas del archivo y las almacena en una lista de strings
         boolean encontrado = false;
         for (int i = 0; i < lineas.size(); i++) {
-            if (lineas.get(i).startsWith(nombre + "-")) {
-                lineas.set(i, nombre + "-" + nuevaNota);
+            if (lineas.get(i).startsWith(nombre + "-")) { //Comprobar que empieza por el nombre seguido de un guion
+                lineas.set(i, nombre + "-" + nuevaNota);//Si se encuentra, se actualiza la línea con el nuevo formato
                 encontrado = true;
                 break;
             }
